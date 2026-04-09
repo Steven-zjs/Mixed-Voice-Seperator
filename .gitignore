@@ -1,0 +1,7 @@
+waveFake_dataset/
+ESC50/
+output/
+infer_output/
+checkpoints/
+__pycache__/
+*.pyc
